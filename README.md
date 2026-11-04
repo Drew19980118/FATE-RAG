@@ -144,3 +144,17 @@ HolisticRAG/
 ├── requirements.txt
 └── README.md
 ```
+
+## 📝 Citation
+
+If you find this repository useful, please cite the corresponding paper.
+
+```bibtex
+@inproceedings{zhang2026towards,
+  title={Towards Holistic Knowledge Retrieval for Augmented Generation: Integrating Graph-Grounded and Query-Aligned Knowledge},
+  author={Zhang, Weidong and Wang, Zhe and Wang, Kewen and Guo, Haifeng and Lian, Shuxuan and Du, Weizhi},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={20661--20681},
+  year={2026}
+}
+```
